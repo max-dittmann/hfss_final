@@ -78,9 +78,8 @@ struct Axis {
 };
 
 //                 name motor dir pwm brake  +dir  deadband gain   deadzone loop  max   state (stopped)
-Axis axisX = {     'x', 'A',  13, 11, 8,     'r',  0.5,     0.043, 38.0,    0.3,  2000,  false, 0, 0, 0, false };  // measured
-Axis axisY = {     'y', 'B',  12, 3,  9,     'r',  0.5,     0.0043, 38.0,    0.2,  2000,  false, 0, 0, 0, false };  // NOT measured
-// axisY: positiveDir is a guess and the gain / deadzone are copied from x.
+Axis axisX = {     'x', 'A',  13, 11, 8,     'r',  0.5,     0.0511, 5,    0.5,  2000,  false, 0, 0, 0, false };  // measured
+Axis axisY = {     'y', 'B',  12, 3,  9,     'r',  0.5,     0.0166, 5,    0.5,  2000,  false, 0, 0, 0, false };  // NOT measured
 // If y moves away from the target instead of towards it, swap 'r' and 'e'.
 
 const int SPEED = 255;                 // PWM, full speed
